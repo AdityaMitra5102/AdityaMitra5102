@@ -1,6 +1,6 @@
 ### Hi there 👋
 ### LinkedIn https://www.linkedin.com/in/aditya-mitra-7b856a147/
-### Instagram https://instagram.com/_hacking_my_codes_/
+### Scholar https://scholar.google.com/citations?user=oXPSCNUAAAAJ&hl=en
 ### Portfolio https://AdityaMitra5102.github.io/
 ### Email adityaarghya0@gmail.com
 
